@@ -1,0 +1,53 @@
+RAHUL JOO WEBSITE - HOW TO PUT IT ONLINE (plain-English guide)
+================================================================
+
+WHAT YOU NEED
+- Web hosting that supports PHP (almost all shared hosting does: Hostinger,
+  Bluehost, GoDaddy, Namecheap, SiteGround...). Plain "static" hosting such as
+  GitHub Pages or Netlify will show the website, but the Admin Panel cannot
+  save there.
+
+STEP 1 - UPLOAD
+1. Log in to your hosting and open "File Manager" (or use FTP like FileZilla).
+2. Open the folder called  public_html  (sometimes "www" or "htdocs").
+3. Upload the ZIP file there and choose "Extract". If the files end up inside
+   an extra folder, move everything inside it up into public_html.
+   You should see index.html, about.html, an "admin" folder, an "api" folder,
+   a "data" folder and an "uploads" folder directly inside public_html.
+
+STEP 2 - ALLOW SAVING
+1. Right-click the folder  data  -> "Permissions" (or "Change permissions") -> 755.
+   (If saving later says "not allowed", use 775 instead.)
+2. Do the same for the folder  uploads.
+   Do the same for  data/backup  if it shows separately.
+
+STEP 3 - OPEN YOUR ADMIN PANEL
+Go to:  https://yourwebsite.com/admin/
+   Username:  admin
+   Password:  Admin@123
+
+STEP 4 - CHANGE THE PASSWORD (do this FIRST, before anything else)
+1. After logging in, click "Password & Security" in the left menu
+   (a red dot reminds you).
+2. Type the current password (Admin@123), then your new one twice.
+   Use at least 8 characters with letters AND numbers.
+   You can change the username too.
+3. Press "Update login details". Write the new password somewhere safe.
+   Forgot it? Delete the file  data/auth.php  in File Manager - the login
+   goes back to admin / Admin@123 so you can set a new one right away.
+
+USING THE PANEL
+- Pick a page on the dashboard, change text/prices/pictures, then press
+  "Save changes". Refresh your website to see it live.
+- Add / remove services, awards and portfolio projects with the "Add" buttons
+  and the bin icons.
+- "Images" shows every picture on the site in one place.
+- "Colour Theme" switches the colours of the whole site (press Save).
+- Old versions of your content are kept in data/backup (last 15 saves).
+
+IMPORTANT
+- Contact form: it opens the visitor's email app addressed to your email.
+- If your host uses Nginx instead of Apache, ask support to block public
+  access to the "data" folder (except content.json) - Apache hosts do it
+  automatically through the included .htaccess files.
+- Turn on HTTPS (free SSL) in your hosting before going live.

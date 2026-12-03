@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Portfolio — Rahul Joo</title>
+<meta content="Selected video editing, cinematography, colour grading and sound design work by Rahul Joo." name="description"/>
+<meta content="#121316" name="theme-color"/><script>document.documentElement.classList.add("rj-pending");setTimeout(function(){document.documentElement.classList.remove("rj-pending")},2500);</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Sora:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- Soft, blurred ambient background (drifting + pulsing glows) -->
+<div aria-hidden="true" class="ambient">
+<div class="blob b1"></div>
+<div class="blob b2"></div>
+<div class="blob b3"></div>
+<div class="blob b4"></div>
+</div>
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="header">
+<div class="container nav">
+<a aria-label="Rahul Joo — Home" class="logo" href="index.html">
+<span class="logo-mark" data-edit="brand.mark">RJ</span>
+<span><span data-edit="brand.name">Rahul Joo</span><small data-edit="brand.sub">Edit · Shoot · Create</small></span>
+</a>
+<button aria-expanded="false" aria-label="Open menu" class="nav-toggle" id="navToggle"><span></span></button>
+<nav aria-label="Main" class="nav-links" id="navLinks">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a aria-current="page" class="active" href="portfolio.html">Portfolio</a>
+<a href="awards.html">Awards</a>
+<a class="nav-cta" href="contact.html">Hire Me</a>
+</nav>
+</div>
+</header>
+<main>
+<!-- ============ PAGE INTRO ============ -->
+<section class="page-hero">
+<div class="container">
+<span class="eyebrow blue" data-edit="portfolio.hero.eyebrow">Portfolio</span>
+<h1 data-edit="portfolio.hero.title">Selected work, <span class="grad-text">crafted with care.</span></h1>
+<p data-edit="portfolio.hero.sub">From long-form YouTube films to scroll-stopping reels, colour grades and sound design. Pick a category to explore the projects.</p>
+</div>
+</section>
+<!-- ============ FILTER TABS + GRID ============ -->
+<section class="portfolio-section" id="portfolio">
+<div class="container">
+<div class="filter-bar">
+<div aria-label="Portfolio categories" class="filter-tabs" id="filterTabs" role="tablist">
+<span aria-hidden="true" class="tab-pill" id="tabPill"></span>
+<!-- Tabs are created by js/portfolio.js from js/portfolio-data.js -->
+</div>
+</div>
+<div aria-live="polite" class="p-grid" id="pGrid"></div>
+<noscript><p style="color:var(--muted);text-align:center;margin-top:40px">Please enable JavaScript to browse the portfolio.</p></noscript>
+</div>
+</section>
+<!-- ============ CLOSING CTA ============ -->
+<section class="section" style="padding-top:clamp(30px,5vw,60px)">
+<div class="container">
+<div class="cta-box reveal">
+<div class="cta-glow g1"></div>
+<div class="cta-glow g2"></div>
+<span class="eyebrow" data-edit="portfolio.cta.eyebrow">Like what you see?</span>
+<h2 data-edit="portfolio.cta.title">Let's make your next project <span class="grad-text">look this good.</span></h2>
+<p data-edit="portfolio.cta.sub">Tell me about your idea and I'll get back to you quickly with a plan.</p>
+<div class="cta-actions">
+<a class="btn btn-primary" href="contact.html"><span data-edit="portfolio.cta.btn1">Start a Project</span><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</a>
+<a class="btn btn-ghost" data-edit="portfolio.cta.btn2" href="index.html">Back to Home</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- ============ LIGHTBOX ============ -->
+<div aria-hidden="true" aria-labelledby="lbTitle" aria-modal="true" class="lb" id="lightbox" role="dialog">
+<div class="lb-backdrop" data-close=""></div>
+<div class="lb-dialog" id="lbDialog">
+<button aria-label="Close project" class="lb-close" data-close="" id="lbClose">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</button>
+<div class="lb-media" id="lbMedia"><img alt="" id="lbImg" src=""/><span class="lb-meta" id="lbMeta"></span></div>
+<div class="lb-body">
+<div class="lb-cat" id="lbCat"></div>
+<h3 id="lbTitle"></h3>
+<p id="lbDesc"></p>
+<div class="lb-tags" id="lbTags"></div>
+<div class="lb-nav">
+<button aria-label="Previous project" class="t-btn" id="lbPrev"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<span class="lb-count" id="lbCount"></span>
+<button aria-label="Next project" class="t-btn" id="lbNext"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M9 6l6 6-6 6"></path></svg></button>
+</div>
+<a class="btn btn-primary lb-cta" href="contact.html"><span data-edit="portfolio.lbCta">Work with me</span><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</a>
+</div>
+</div>
+</div>
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-about">
+<a class="logo" href="index.html"><span class="logo-mark" data-edit="brand.mark">RJ</span><span><span data-edit="brand.name">Rahul Joo</span><small data-edit="brand.sub">Edit · Shoot · Create</small></span></a>
+<p data-edit="footer.about">Professional video editor and cinematographer. We don't just capture. We create.</p>
+<div class="socials">
+<a aria-label="Instagram" data-social="instagram" href="https://www.instagram.com/" rel="noopener noreferrer" target="_blank"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.500" cy="6.500" fill="currentColor" r="1"></circle></svg></a>
+<a aria-label="YouTube" data-social="youtube" href="https://www.youtube.com/" rel="noopener noreferrer" target="_blank"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24"><rect height="14" rx="4" width="19" x="2.500" y="5"></rect><path d="M10 9.500v5l4.500-2.500z" fill="currentColor"></path></svg></a>
+</div>
+</div>
+<div class="footer-col">
+<h4>Quick Links</h4>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="awards.html">Awards</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h4>Get in Touch</h4>
+<ul>
+<li><a data-site="email" data-site-text="1" href="mailto:rahxll.1x@gmail.com">rahxll.1x@gmail.com</a></li>
+<li><a href="contact.html">Book a project</a></li>
+<li><a href="portfolio.html">See my showreel</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© <span id="year">2026</span> <span data-edit="footer.rights">Rahul Joo. All rights reserved.</span></span>
+<span data-edit="footer.credit">Crafted with a cinematic eye.</span>
+</div>
+</div>
+</footer>
+<script src="js/content-default.js"></script><script src="js/site.js"></script><script src="js/main.js"></script>
+
+<script src="js/portfolio.js"></script>
+</body>
+</html>
